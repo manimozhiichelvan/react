@@ -1,0 +1,31 @@
+.card{
+    width: 300px;
+    border-color: black;
+    border-style: solid;
+    border-width: 2px;
+    color: white;
+    margin-left: 2%;
+    text-align: center;
+    border-radius: 20px;
+  
+    
+    
+
+}
+img{
+    width: 300px;
+    height: 250px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+   
+}
+.con{
+    display: flex;
+    margin-top: 5%;
+    margin-left: 10%;
+
+    
+}
+input{
+    margin-left: 40%;
+}

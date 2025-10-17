@@ -1,0 +1,24 @@
+.nav .ul{
+    display: flex;
+    background-color: rgba(73, 58, 58, 0.247);
+    
+
+}
+ul{
+    background-color: rgba(255, 255, 255, 0.349);
+    margin-left: 1%;
+    padding: 1%;
+    border-radius: 20px;
+}
+body{
+    background-image: url(./assets/b.jpg);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    
+}
+hover:ul{
+    background-color: aliceblue;
+}
+.link{
+    text-decoration: none;
+}
